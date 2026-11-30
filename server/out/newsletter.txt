@@ -1,25 +1,25 @@
-*Quantum Algo – vendredi 27 novembre 2026*
+*Quantum Algo – lundi 30 novembre 2026*
 
 *Indices* (proba hausse 1 sem.)
-CAC 40 +0,44 % → 51 %
-S&P 500 +0,68 % → 50 %
-NASDAQ 100 +0,95 % → 50 %
-DOW JONES +0,65 % → 50 %
-DAX 40 +0,58 % → 50 %
-FTSE MIB +1,71 % → 50 %
-NIKKEI 225 +0,86 % → 50 %
+CAC 40 -0,07 % → 51 %
+S&P 500 +0,52 % → 51 %
+NASDAQ 100 +1,10 % → 51 %
+DOW JONES +0,09 % → 51 %
+DAX 40 -0,27 % → 50 %
+FTSE MIB +0,04 % → 50 %
+NIKKEI 225 +2,11 % → 50 %
 
 *Opportunités*
-• Schneider Electric – Attendre la confirmation (3 mois) 56 %
-  entrée 244,80-247,35, stop 219,31, objectif 287,08, revoir le 03/03
-• Air Liquide – Attendre un repli (3 mois) 56 %
-  entrée 186,78-188,77, stop 179,80, objectif 200,20, revoir le 03/03
-• TotalEnergies – Entrer (3 mois) 56 %
-  entrée 78,13-79,23, stop 74,21, objectif 85,99, revoir le 24/02
-• Sanofi – Attendre un repli (3 mois) 56 %
-  entrée 87,17-89,29, stop 79,78, objectif 100,90, revoir le 03/03
-• Capgemini – Entrer (3 mois) 56 %
-  entrée 119,75-122,27, stop 110,77, objectif 137,87, revoir le 24/02
+• Michelin – Attendre la confirmation (3 mois) 56 %
+  entrée 33,85-34,03, stop 32,02, objectif 37,31, revoir le 04/03
+• ExxonMobil – Attendre la confirmation (3 mois) 56 %
+  entrée 171,71-172,87, stop 160,12, objectif 191,12, revoir le 04/03
+• Costco – Entrer (3 mois) 56 %
+  entrée 1072,54-1085,73, stop 1025,44, objectif 1170,47, revoir le 25/02
+• Procter & Gamble – Entrer (3 mois) 56 %
+  entrée 170,86-172,95, stop 163,40, objectif 187,90, revoir le 25/02
+• Coca-Cola – Entrer (3 mois) 56 %
+  entrée 95,18-96,43, stop 90,73, objectif 104,10, revoir le 25/02
 
 Fiabilité réelle 1 sem. : 10 % sur 94 prévisions
 
