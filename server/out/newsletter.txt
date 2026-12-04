@@ -1,25 +1,21 @@
-*Quantum Algo – jeudi 3 décembre 2026*
+*Quantum Algo – vendredi 4 décembre 2026*
 
 *Indices* (proba hausse 1 sem.)
-CAC 40 +1,72 % → 51 %
-S&P 500 -0,04 % → 51 %
-NASDAQ 100 -0,57 % → 51 %
-DOW JONES +0,63 % → 51 %
-DAX 40 +0,95 % → 51 %
-FTSE MIB +0,99 % → 51 %
-NIKKEI 225 +1,79 % → 51 %
+CAC 40 +0,08 % → 51 %
+S&P 500 +0,06 % → 51 %
+NASDAQ 100 +0,89 % → 51 %
+DOW JONES -0,20 % → 51 %
+DAX 40 +0,04 % → 51 %
+FTSE MIB -0,66 % → 51 %
+NIKKEI 225 -2,69 % → 51 %
 
 *Opportunités*
-• Airbus – Attendre la confirmation (3 mois) 56 %
-  entrée 205,00-206,63, stop 188,72, objectif 229,42, revoir le 05/03
-• Michelin – Attendre la confirmation (3 mois) 56 %
-  entrée 33,02-33,20, stop 31,24, objectif 36,19, revoir le 05/03
-• Eurofins – Attendre un repli (3 mois) 56 %
-  entrée 85,68-86,97, stop 81,18, objectif 94,28, revoir le 05/03
-• JPMorgan – Attendre la confirmation (3 mois) 56 %
-  entrée 336,89-339,11, stop 314,70, objectif 370,17, revoir le 08/03
-• Johnson & Johnson – Entrer (3 mois) 56 %
-  entrée 264,30-268,82, stop 248,12, objectif 296,64, revoir le 01/03
+• Costco – Entrer (3 mois) 56 %
+  entrée 1085,99-1098,97, stop 1039,61, objectif 1178,73, revoir le 02/03
+• Intesa Sanpaolo – Attendre la confirmation (3 mois) 56 %
+  entrée 6,22-6,26, stop 5,79, objectif 6,92, revoir le 08/03
+• UniCredit – Entrer (3 mois) 56 %
+  entrée 79,09-80,70, stop 73,35, objectif 91,28, revoir le 01/03
 
 Fiabilité réelle 1 sem. : 10 % sur 94 prévisions
 
