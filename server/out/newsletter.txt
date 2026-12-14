@@ -1,16 +1,19 @@
-*Quantum Algo – vendredi 11 décembre 2026*
+*Quantum Algo – lundi 14 décembre 2026*
 
 *Indices* (proba hausse 1 sem.)
-CAC 40 -0,37 % → 50 %
-S&P 500 +0,28 % → 50 %
-NASDAQ 100 +1,28 % → 50 %
-DOW JONES -0,31 % → 50 %
-DAX 40 -1,13 % → 50 %
-FTSE MIB -1,11 % → 50 %
-NIKKEI 225 +0,77 % → 50 %
+CAC 40 -0,17 % → 50 %
+S&P 500 -1,15 % → 50 %
+NASDAQ 100 -1,37 % → 50 %
+DOW JONES -1,01 % → 50 %
+DAX 40 +0,17 % → 50 %
+FTSE MIB +0,04 % → 50 %
+NIKKEI 225 -3,76 % → 50 %
 
 *Opportunités*
-Aucune aujourd'hui.
+• Toyota – Entrer (1 mois) 53 %
+  entrée 3410,21-3465,91, stop 3274,94, objectif 3769,14, revoir le 12/01
+• Broadcom – Entrer (1 mois) 53 %
+  entrée 338,52-351,96, stop 305,88, objectif 411,48, revoir le 12/01
 
 Fiabilité réelle 1 sem. : 10 % sur 94 prévisions
 
