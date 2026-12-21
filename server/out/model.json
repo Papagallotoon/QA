@@ -1,5 +1,5 @@
 {
- "version": "2026-12-18",
+ "version": "2026-12-21",
  "source": "learned",
  "features": [
   "sma20",
@@ -96,100 +96,100 @@
    },
    "k": 0,
    "oos": {
-    "ic": -0.0075,
-    "acc": 0.4875,
+    "ic": -0.011,
+    "acc": 0.4861,
     "accConf": null,
     "nConf": 0,
     "brier": 0.25,
-    "n": 7780
+    "n": 7799
    }
   },
   "1S": {
    "weights": {
-    "sma20": 0.00103,
-    "sma50": -0.00384,
-    "sma100": -0.00625,
-    "sma200": 0.00774,
-    "ema12": -0.00287,
-    "ema26": 0.00016,
-    "ema50": 0.00223,
-    "hma21": 0.00257,
-    "kama": -0.0139,
-    "tema20": 0.00178,
-    "dema20": 0.00207,
-    "golden": -0.00565,
-    "emacross": -0.00176,
-    "macdh": -0.00232,
-    "macd0": -0.00487,
-    "ppo": -0.00395,
-    "adx": 0.00174,
-    "cloud": -0.00239,
-    "tk": -0.00261,
-    "sar": -0.01475,
-    "supertrend": 0.01069,
-    "aroon": -0.00307,
-    "vortex": -0.00193,
-    "trix": 0.00027,
-    "linreg": -0.00028,
-    "heikin": -0.00013,
-    "donbreak": -0.00232,
-    "hi52": -0.00023,
-    "kst": 0.00807,
-    "coppock": -0.00026,
-    "rsi14": 0.00032,
-    "rsi2": -0.00256,
-    "crsi": -0.00137,
-    "stochk": 0.00194,
-    "stochx": -0.00535,
-    "stochrsi": 0.00053,
-    "cci": 0.00121,
-    "willr": 0.00194,
-    "roc12": -0.0037,
-    "roc63": -0.00386,
-    "roc126": 0.00255,
-    "mom10": -0.01431,
-    "mfi": 0.00046,
-    "tsi": -0.00547,
-    "uo": -0.0006,
-    "ao": -0.0098,
-    "dmi": -0.00367,
-    "cmo": 0.00227,
-    "fisher": 0.00128,
-    "stc": -0.00018,
-    "rvi": -0.00813,
-    "elder": 0.00097,
-    "bop": 0.00098,
-    "qstick": 0.01078,
-    "zscore": 0.00398,
-    "rsidiv": -0.00051,
-    "bbpct": 0.00398,
-    "keltner": 0.00152,
-    "squeeze": -0.00481,
-    "obv": -0.00765,
-    "obvma": 0.0064,
-    "cmf": -0.00531,
-    "ad": 0.00626,
-    "chaikin": -0.00008,
-    "vwap": -0.00168,
-    "vwma": -0.00162,
-    "force": 0.00162,
-    "eom": 0.00565,
-    "volconf": -0.00199,
-    "klinger": 0.01231,
-    "pvt": -0.00342,
-    "nvi": 0.01455,
-    "pivot": 0.001,
-    "r1s1": -0.00235,
-    "fib": 0.01294,
-    "dist200": -0.00161,
-    "rs21": 0.01127,
-    "rs63": 0.00851,
-    "engulf": -0.00256,
-    "hammer": 0.00151,
-    "star": -0.00057,
-    "soldiers": 0.00194
+    "sma20": 0.00119,
+    "sma50": -0.0035,
+    "sma100": -0.00671,
+    "sma200": 0.00755,
+    "ema12": -0.00303,
+    "ema26": 0.00033,
+    "ema50": 0.00235,
+    "hma21": 0.00236,
+    "kama": -0.01341,
+    "tema20": 0.0021,
+    "dema20": 0.00244,
+    "golden": -0.0055,
+    "emacross": -0.00143,
+    "macdh": -0.00247,
+    "macd0": -0.00483,
+    "ppo": -0.00428,
+    "adx": 0.00197,
+    "cloud": -0.00265,
+    "tk": -0.002,
+    "sar": -0.01512,
+    "supertrend": 0.01057,
+    "aroon": -0.00297,
+    "vortex": -0.00135,
+    "trix": -0.00014,
+    "linreg": -0.00065,
+    "heikin": -0.0002,
+    "donbreak": -0.0022,
+    "hi52": -0.00011,
+    "kst": 0.00747,
+    "coppock": -0.00037,
+    "rsi14": -0.00002,
+    "rsi2": -0.00322,
+    "crsi": -0.00168,
+    "stochk": 0.00198,
+    "stochx": -0.00611,
+    "stochrsi": 0.00054,
+    "cci": 0.00159,
+    "willr": 0.00198,
+    "roc12": -0.0039,
+    "roc63": -0.00454,
+    "roc126": 0.00226,
+    "mom10": -0.01424,
+    "mfi": 0.00047,
+    "tsi": -0.00522,
+    "uo": -0.00099,
+    "ao": -0.00972,
+    "dmi": -0.00401,
+    "cmo": 0.00213,
+    "fisher": 0.00103,
+    "stc": -0.00043,
+    "rvi": -0.00846,
+    "elder": 0.001,
+    "bop": 0.00095,
+    "qstick": 0.01091,
+    "zscore": 0.00352,
+    "rsidiv": -0.0006,
+    "bbpct": 0.00352,
+    "keltner": 0.00179,
+    "squeeze": -0.00491,
+    "obv": -0.0079,
+    "obvma": 0.00668,
+    "cmf": -0.00582,
+    "ad": 0.00651,
+    "chaikin": -0.00007,
+    "vwap": -0.00136,
+    "vwma": -0.00098,
+    "force": 0.00063,
+    "eom": 0.00609,
+    "volconf": -0.00211,
+    "klinger": 0.01232,
+    "pvt": -0.00401,
+    "nvi": 0.01497,
+    "pivot": 0.0014,
+    "r1s1": -0.00185,
+    "fib": 0.01303,
+    "dist200": -0.00169,
+    "rs21": 0.01087,
+    "rs63": 0.00938,
+    "engulf": -0.00236,
+    "hammer": 0.00114,
+    "star": -0.00081,
+    "soldiers": 0.00175
    },
-   "intercept": 0.02114,
+   "intercept": 0.02136,
    "alpha": 0.5,
    "calib": {
     "a": 0,
@@ -197,8 +197,8 @@
    },
    "k": 0,
    "oos": {
-    "ic": -0.0072,
-    "acc": 0.5114,
+    "ic": -0.0042,
+    "acc": 0.5122,
     "accConf": null,
     "nConf": 0,
     "brier": 0.25,
@@ -210,15 +210,15 @@
    "intercept": 0,
    "alpha": "vote",
    "calib": {
-    "a": 0.0304,
-    "b": 0.1629
+    "a": 0.0355,
+    "b": 0.1395
    },
-   "k": 0.1037,
+   "k": 0.0926,
    "oos": {
-    "ic": 0.0402,
-    "acc": 0.5125,
-    "accConf": 0.5244,
-    "nConf": 656,
+    "ic": 0.0359,
+    "acc": 0.5102,
+    "accConf": 0.4473,
+    "nConf": 313,
     "brier": 0.2497,
     "n": 7761
    }
@@ -228,99 +228,99 @@
    "intercept": 0,
    "alpha": "vote",
    "calib": {
-    "a": 0.0986,
-    "b": 0.2914
+    "a": 0.0971,
+    "b": 0.2734
    },
-   "k": 0.0369,
+   "k": 0.031,
    "oos": {
-    "ic": 0.0148,
-    "acc": 0.5254,
-    "accConf": 0.5569,
-    "nConf": 3841,
-    "brier": 0.2485,
+    "ic": 0.0125,
+    "acc": 0.523,
+    "accConf": 0.5542,
+    "nConf": 3816,
+    "brier": 0.2486,
     "n": 7671
    }
   }
  },
- "createdAt": "2026-12-18T11:25:37.732Z",
+ "createdAt": "2026-12-21T13:07:31.536Z",
  "universe": 66,
- "summary": "Modèle ré-entraîné le 18/12 sur 66 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
+ "summary": "Modèle ré-entraîné le 21/12 sur 66 valeurs et ~3 ans d'historique ; 0 amélioration(s) adoptée(s) aujourd'hui.",
  "report": {
   "1J": {
-   "samples": 36074,
-   "train": 28228,
-   "val": 7780,
+   "samples": 35980,
+   "train": 28134,
+   "val": 7799,
    "configChanged": false,
    "from": "vote",
    "to": "vote",
-   "bestIc": -0.0075,
-   "championIc": -0.0075,
+   "bestIc": -0.01,
+   "championIc": -0.011,
    "configs": [
     {
      "alpha": "vote",
-     "ic": -0.0075
+     "ic": -0.011
     },
     {
      "alpha": 0.0005,
-     "ic": -0.0138
+     "ic": -0.01
     },
     {
      "alpha": 0.005,
-     "ic": -0.014
+     "ic": -0.0102
     },
     {
      "alpha": 0.05,
-     "ic": -0.0153
+     "ic": -0.0116
     },
     {
      "alpha": 0.5,
-     "ic": -0.0194
+     "ic": -0.0158
     }
    ],
    "oos": {
-    "ic": -0.0075,
-    "acc": 0.4875,
+    "ic": -0.011,
+    "acc": 0.4861,
     "accConf": null,
     "nConf": 0,
     "brier": 0.25,
-    "n": 7780
+    "n": 7799
    },
    "top": []
   },
   "1S": {
-   "samples": 35810,
-   "train": 27700,
+   "samples": 35716,
+   "train": 27606,
    "val": 7780,
    "configChanged": false,
    "from": 0.5,
    "to": 0.5,
-   "bestIc": -0.0072,
-   "championIc": -0.0072,
+   "bestIc": -0.0042,
+   "championIc": -0.0042,
    "configs": [
     {
      "alpha": "vote",
-     "ic": -0.0201
+     "ic": -0.0212
     },
     {
      "alpha": 0.0005,
-     "ic": -0.0198
+     "ic": -0.0163
     },
     {
      "alpha": 0.005,
-     "ic": -0.0189
+     "ic": -0.0153
     },
     {
      "alpha": 0.05,
-     "ic": -0.0144
+     "ic": -0.0107
     },
     {
      "alpha": 0.5,
-     "ic": -0.0072
+     "ic": -0.0042
     }
    ],
    "oos": {
-    "ic": -0.0072,
-    "acc": 0.5114,
+    "ic": -0.0042,
+    "acc": 0.5122,
     "accConf": null,
     "nConf": 0,
     "brier": 0.25,
@@ -330,108 +330,108 @@
     {
      "id": "sar",
      "name": "SAR parabolique",
-     "w": -0.01475
+     "w": -0.01512
     },
     {
      "id": "nvi",
      "name": "Negative Volume Index",
-     "w": 0.01455
+     "w": 0.01497
     },
     {
      "id": "mom10",
      "name": "Momentum (10)",
-     "w": -0.01431
+     "w": -0.01424
     },
     {
      "id": "kama",
      "name": "KAMA 10 (adaptative)",
-     "w": -0.0139
+     "w": -0.01341
     },
     {
      "id": "fib",
      "name": "Retracement Fibonacci 61,8 %",
-     "w": 0.01294
+     "w": 0.01303
     }
    ]
   },
   "1M": {
-   "samples": 34754,
-   "train": 25626,
+   "samples": 34660,
+   "train": 25532,
    "val": 7761,
    "configChanged": false,
    "from": "vote",
    "to": "vote",
-   "bestIc": 0.0402,
-   "championIc": 0.0402,
+   "bestIc": 0.0359,
+   "championIc": 0.0359,
    "configs": [
     {
      "alpha": "vote",
-     "ic": 0.0402
+     "ic": 0.0359
     },
     {
      "alpha": 0.0005,
-     "ic": -0.0663
+     "ic": -0.0668
     },
     {
      "alpha": 0.005,
-     "ic": -0.0664
+     "ic": -0.067
     },
     {
      "alpha": 0.05,
-     "ic": -0.0676
+     "ic": -0.0683
     },
     {
      "alpha": 0.5,
-     "ic": -0.0581
+     "ic": -0.0578
     }
    ],
    "oos": {
-    "ic": 0.0402,
-    "acc": 0.5125,
-    "accConf": 0.5244,
-    "nConf": 656,
+    "ic": 0.0359,
+    "acc": 0.5102,
+    "accConf": 0.4473,
+    "nConf": 313,
     "brier": 0.2497,
     "n": 7761
    },
    "top": []
   },
   "3M": {
-   "samples": 31982,
-   "train": 20320,
+   "samples": 31888,
+   "train": 20226,
    "val": 7671,
    "configChanged": false,
    "from": "vote",
    "to": "vote",
-   "bestIc": 0.0148,
-   "championIc": 0.0148,
+   "bestIc": 0.0125,
+   "championIc": 0.0125,
    "configs": [
     {
      "alpha": "vote",
-     "ic": 0.0148
+     "ic": 0.0125
     },
     {
      "alpha": 0.0005,
-     "ic": -0.0803
+     "ic": -0.0857
     },
     {
      "alpha": 0.005,
-     "ic": -0.0805
+     "ic": -0.086
     },
     {
      "alpha": 0.05,
-     "ic": -0.0775
+     "ic": -0.0841
     },
     {
      "alpha": 0.5,
-     "ic": -0.035
+     "ic": -0.042
     }
    ],
    "oos": {
-    "ic": 0.0148,
-    "acc": 0.5254,
-    "accConf": 0.5569,
-    "nConf": 3841,
-    "brier": 0.2485,
+    "ic": 0.0125,
+    "acc": 0.523,
+    "accConf": 0.5542,
+    "nConf": 3816,
+    "brier": 0.2486,
     "n": 7671
    },
    "top": []
