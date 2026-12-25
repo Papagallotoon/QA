@@ -1,13 +1,13 @@
-*Quantum Algo – jeudi 24 décembre 2026*
+*Quantum Algo – vendredi 25 décembre 2026*
 
 *Indices* (proba hausse 1 sem.)
-CAC 40 +0,39 % → 50 %
-S&P 500 +0,82 % → 51 %
-NASDAQ 100 +1,22 % → 51 %
-DOW JONES +0,65 % → 51 %
+CAC 40 +0,32 % → 50 %
+S&P 500 +0,71 % → 51 %
+NASDAQ 100 +0,50 % → 51 %
+DOW JONES +0,86 % → 52 %
 DAX 40 +1,41 % → 51 %
-FTSE MIB +1,10 % → 50 %
-NIKKEI 225 +0,70 % → 50 %
+FTSE MIB +1,10 % → 51 %
+NIKKEI 225 -0,61 % → 51 %
 
 *Opportunités*
 Aucune aujourd'hui.
